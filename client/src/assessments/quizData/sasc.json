@@ -1,0 +1,49 @@
+{
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the Agile Manifesto?",
+        "options": [
+          "A set of values and principles for software development",
+          "A specific methodology for project management",
+          "A document outlining project requirements",
+          "A tool for tracking progress in software development"
+        ],
+        "answer": "A set of values and principles for software development"
+      },
+      {
+        "id": 2,
+        "question": "What is Scrum?",
+        "options": [
+          "A framework for agile software development",
+          "A project management tool",
+          "A set of best practices for software development",
+          "A type of software testing"
+        ],
+        "answer": "A framework for agile software development"
+      },
+      {
+        "id": 3,
+        "question": "What is a sprint in Scrum?",
+        "options": [
+          "A meeting where team members discuss progress",
+          "A specific phase of the software development process",
+          "A tool for tracking project progress",
+          "A type of software testing"
+        ],
+        "answer": "A specific phase of the software development process"
+      },
+      {
+        "id": 4,
+        "question": "Who is responsible for creating the product backlog in Scrum?",
+        "options": [
+          "The product owner",
+          "The development team",
+          "The Scrum master",
+          "The stakeholders"
+        ],
+        "answer": "The product owner"
+      }
+    ]
+  }
+  

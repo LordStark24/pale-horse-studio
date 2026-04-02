@@ -1,0 +1,339 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the primary responsibility of a Scrum Master?",
+      "options": [
+        "A) Creating the product backlog",
+        "B) Managing the team's work progress",
+        "C) Facilitating and coaching the Scrum team",
+        "D) Making all the decisions for the team"
+      ],
+      "answer": "C) Facilitating and coaching the Scrum team"
+    },
+    {
+      "id": 2,
+      "question": "In Scrum, who is responsible for adding items to the Sprint Backlog?",
+      "options": [
+        "A) Scrum Master",
+        "B) Product Owner",
+        "C) Development Team",
+        "D) Stakeholders"
+      ],
+      "answer": "C) Development Team"
+    },
+    {
+      "id": 3,
+      "question": "What is the recommended Scrum Team size?",
+      "options": [
+        "A) 3-5 members",
+        "B) 5-7 members",
+        "C) 7-9 members",
+        "D) As many members as needed"
+      ],
+      "answer": "B) 5-7 members"
+    },
+    {
+      "id": 4,
+      "question": "Which event is an opportunity for the Scrum Team to inspect and adapt their process?",
+      "options": [
+        "A) Daily Standup",
+        "B) Sprint Review",
+        "C) Sprint Planning",
+        "D) Sprint Retrospective"
+      ],
+      "answer": "D) Sprint Retrospective"
+    },
+    {
+      "id": 5,
+      "question": "Who is responsible for prioritizing the Product Backlog?",
+      "options": [
+        "A) Scrum Master",
+        "B) Development Team",
+        "C) Product Owner",
+        "D) Scrum Team"
+      ],
+      "answer": "C) Product Owner"
+    },
+    {
+      "id": 6,
+      "question": "What is the recommended duration for a Sprint?",
+      "options": [
+        "A) 1 week",
+        "B) 2 weeks",
+        "C) 3 weeks",
+        "D) 4 weeks"
+      ],
+      "answer": "B) 2 weeks"
+    },
+    {
+      "id": 7,
+      "question": "During the Daily Standup, team members should answer three questions. Which of the following is NOT one of those questions?",
+      "options": [
+        "A) What did I do yesterday?",
+        "B) What will I do today?",
+        "C) What impediments am I facing?",
+        "D) What is my plan for the entire Sprint?"
+      ],
+      "answer": "D) What is my plan for the entire Sprint?"
+    },
+    {
+      "id": 8,
+      "question": "Who is responsible for removing obstacles or blockers that prevent the Development Team from achieving their Sprint Goal?",
+      "options": [
+        "A) Scrum Master",
+        "B) Product Owner",
+        "C) Development Team",
+        "D) Stakeholders"
+      ],
+      "answer": "A) Scrum Master"
+    },
+    {
+      "id": 9,
+      "question": "Which artifact is used to track all the work that the Development Team needs to do in the Sprint?",
+      "options": [
+        "A) Product Backlog",
+        "B) Sprint Backlog",
+        "C) Increment",
+        "D) Burndown Chart"
+      ],
+      "answer": "B) Sprint Backlog"
+    },
+    {
+      "id": 10,
+      "question": "What is the purpose of the Sprint Review?",
+      "options": [
+        "A) To demonstrate the work done in the Sprint",
+        "B) To plan the next Sprint",
+        "C) To retrospect on the Sprint",
+        "D) To finalize the product release"
+      ],
+      "answer": "A) To demonstrate the work done in the Sprint"
+    },
+    {
+      "id": 11,
+      "question": "The maximum length that a Sprint can be, is?",
+      "options": [
+        "A) 1 week",
+        "B) 2 weeks",
+        "C) 3 weeks",
+        "D) 4 weeks"
+      ],
+      "answer": "D) 4 weeks"
+    },
+    {
+      "id": 12,
+      "question": "What happens if the Development Team cannot complete all the selected Product Backlog items by the end of the Sprint?",
+      "options": [
+        "A) The Scrum Master should extend the Sprint duration.",
+        "B) The incomplete items are carried over to the next Sprint.",
+        "C) The Product Owner decides which items to drop.",
+        "D) The Scrum Team is disbanded."
+      ],
+      "answer": "B) The incomplete items are carried over to the next Sprint."
+    },
+    {
+      "id": 13,
+      "question": "What is the recommended maximum size of the Product Backlog?",
+      "options": [
+        "A) 10 items",
+        "B) 50 items",
+        "C) 100 items",
+        "D) No specific limit"
+      ],
+      "answer": "D) No specific limit"
+    },
+    {
+      "id": 14,
+      "question": "Who is responsible for canceling a Sprint?",
+      "options": [
+        "A) Scrum Master",
+        "B) Product Owner",
+        "C) Development Team",
+        "D) Stakeholders"
+      ],
+      "answer": "B) Product Owner"
+    },
+    {
+      "id": 15,
+      "question": "What is the timebox for the Daily Scrum (Daily Standup) meeting?",
+      "options": [
+        "A) 15 minutes",
+        "B) 30 minutes",
+        "C) 1 hour",
+        "D) As long as needed"
+      ],
+      "answer": "A) 15 minutes"
+    },
+    {
+      "id": 16,
+      "question": "Who is responsible for defining the Sprint Goal?",
+      "options": [
+        "A) Scrum Master",
+        "B) Development Team",
+        "C) Product Owner",
+        "D) Scrum Team"
+      ],
+      "answer": "C) Product Owner"
+    },
+    {
+      "id": 17,
+      "question": "What is the purpose of the Sprint Retrospective?",
+      "options": [
+        "A) To review and approve the work done",
+        "B) To plan the next Sprint",
+        "C) To inspect the increment and adapt the process",
+        "D) To demonstrate the completed work to stakeholders"
+      ],
+      "answer": "C) To inspect the increment and adapt the process"
+    },
+
+    {
+    "id": 18,
+    "question": "Which event marks the end of a Sprint?",
+    "options": [
+        "A) Sprint Review",
+        "B) Sprint Retrospective",
+        "C) Daily Standup",
+        "D) Sprint Planning"
+    ],
+    "answer": "A) Sprint Review"
+    },
+    {
+    "id": 19,
+    "question": "In Scrum, what is the recommended time for holding the Sprint Review?",
+    "options": [
+        "A) 1 hour per week of Sprint duration",
+        "B) 1 hour",
+        "C) 2 hours",
+        "D) 4 hours"
+    ],
+    "answer": "A) 1 hour per week of Sprint duration"
+    },
+    {
+    "id": 20,
+    "question": "Who can be present at the Daily Scrum (Daily Standup) meeting?",
+    "options": [
+        "A) Scrum Master, Product Owner, and Development Team",
+        "B) Development Team only",
+        "C) Scrum Master and Product Owner only",
+        "D) Scrum Master only"
+    ],
+    "answer": "A) Scrum Master, Product Owner, and Development Team"
+    },
+    
+        {
+          "id": 21,
+          "question": "How do you handle team conflicts or disagreements?",
+          "options": [
+            "A) Ignore the conflicts and hope they resolve on their own.",
+            "B) Escalate the conflicts to the upper management for resolution.",
+            "C) Encourage open communication and facilitate conflict resolution within the team.",
+            "D) Assign blame to specific team members to resolve conflicts."
+          ],
+          "answer": "C) Encourage open communication and facilitate conflict resolution within the team."
+        },
+        {
+          "id": 22,
+          "question": "What strategies do you use to help the team become more self-organized?",
+          "options": [
+            "A) Assign tasks to individual team members to ensure efficiency.",
+            "B) Dictate the team's decisions to avoid any confusion.",
+            "C) Allow the team to figure out their own processes and support them when needed.",
+            "D) Maintain strict control over the team to ensure they stay on track."
+          ],
+          "answer": "C) Allow the team to figure out their own processes and support them when needed."
+        },
+        {
+          "id": 23,
+          "question": "How do you handle situations when the team cannot meet the Sprint goal?",
+          "options": [
+            "A) Extend the Sprint duration to give the team more time.",
+            "B) Allow the team to carry over unfinished work to the next Sprint.",
+            "C) Cancel the Sprint and start a new one with different goals.",
+            "D) Collaborate with the team to identify and address the impediments."
+          ],
+          "answer": "D) Collaborate with the team to identify and address the impediments."
+        },
+        {
+          "id": 24,
+          "question": "As a Scrum Master, how do you ensure effective communication with stakeholders?",
+          "options": [
+            "A) Limit the information shared with stakeholders to avoid potential conflicts.",
+            "B) Act as the sole communication channel between the team and stakeholders.",
+            "C) Facilitate regular meetings and open channels for transparent communication.",
+            "D) Shield the team from any interactions with stakeholders."
+          ],
+          "answer": "C) Facilitate regular meetings and open channels for transparent communication."
+        },
+        {
+          "id": 25,
+          "question": "How do you handle situations when the Product Owner frequently changes requirements mid-Sprint?",
+          "options": [
+            "A) Comply with the changes and disregard the impact on the team's work.",
+            "B) Refuse to accept any changes once the Sprint has started.",
+            "C) Collaborate with the Product Owner and the team to understand the impact and adjust the Sprint as needed.",
+            "D) Escalate the issue to higher management for resolution."
+          ],
+          "answer": "C) Collaborate with the Product Owner and the team to understand the impact and adjust the Sprint as needed."
+        },
+        {
+          "id": 26,
+          "question": "How do you encourage continuous improvement within the Scrum Team?",
+          "options": [
+            "A) Discourage the team from trying new approaches to avoid disruptions.",
+            "B) Conduct regular training sessions to enforce improvement.",
+            "C) Lead by example and encourage the team to experiment and learn from their experiences.",
+            "D) Punish team members for any mistakes made during the Sprint."
+          ],
+          "answer": "C) Lead by example and encourage the team to experiment and learn from their experiences."
+        },
+        {
+          "id": 27,
+          "question": "How do you handle a situation where the team is consistently not delivering the Sprint commitments?",
+          "options": [
+            "A) Blame the team for their lack of commitment and dedication.",
+            "B) Lower the Sprint goals to match the team's current capacity.",
+            "C) Investigate the root causes with the team and find ways to address the issues.",
+            "D) Remove team members who are perceived to be underperforming."
+          ],
+          "answer": "C) Investigate the root causes with the team and find ways to address the issues."
+        },
+        {
+          "id": 28,
+          "question": "How do you ensure that the Scrum events are valuable and productive for the team?",
+          "options": [
+            "A) Skip events that seem unnecessary to save time.",
+            "B) Stick to a rigid schedule without any room for feedback.",
+            "C) Solicit feedback from the team and make improvements to the events.",
+            "D) Dictate how the events should be conducted without involving the team."
+          ],
+          "answer": "C) Solicit feedback from the team and make improvements to the events."
+        },
+        {
+          "id": 29,
+          "question": "How do you handle situations where the team is not receptive to change?",
+          "options": [
+            "A) Force the team to adopt the changes without any explanation.",
+            "B) Allow the team to resist change as long as it doesn't impact the project timeline.",
+            "C) Communicate the reasons for the change and involve the team in the decision-making process.",
+            "D) Ignore the resistance and proceed with the changes regardless."
+          ],
+          "answer": "C) Communicate the reasons for the change and involve the team in the decision-making process."
+        },
+        {
+          "id": 30,
+          "question": "How do you handle disagreements between the Product Owner and the Development Team?",
+          "options": [
+            "A) Avoid getting involved and let them sort it out themselves.",
+            "B) Always side with the Product Owner to maintain a positive relationship.",
+            "C) Facilitate a conversation between the parties and encourage collaboration.",
+            "D) Escalate the disagreements to higher management for resolution."
+          ],
+          "answer": "C) Facilitate a conversation between the parties and encourage collaboration."
+        }
+      
+    
+    
+ ]
+}

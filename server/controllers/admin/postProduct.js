@@ -1,0 +1,30 @@
+const db = require("../models");
+const Product = db.Product;
+
+const createProduct = async (req, res) => {
+  try {
+    console.log("Request body:", req.body);
+    console.log("Request file:", req.file);
+    const { name, price, description, category, stock } = req.body;
+    const image = req.file ? req.file.filename : null;
+
+    const product = await Product.create({
+      name,
+      price,
+      description,
+      category,
+      stock,
+      image,
+    });
+
+    res.status(201).json({
+      message: "Product created successfully.",
+      product,
+    });
+  } catch (error) {
+    console.error("Error creating product:", error);
+    res.status(500).json({ error: "Internal Server Error." });
+  }
+};
+
+module.exports = { createProduct };

@@ -1,0 +1,67 @@
+[
+    {
+      "id": "sasc",
+      "name": "Scrum Master+ Certification Assessment",
+      "certName": "Scrum Master+",
+      "price": 24.99,
+      "type": "assessment"
+     
+    },
+    {
+      "id": "sasc-sg",
+      "name": "Scrum Master+ Certification Study Guide",
+      "certName": "",
+      "price": 9.99,
+      "type": "study-guide"
+     
+    },
+    {
+        "id": "saap",
+        "name": "Agile Practices Certification Assessment",
+        "certName": "Agile Practices",
+        "price": 24.99,
+        "type": "assessment"
+       
+      },
+      {
+        "id": "saap-sg",
+        "name": "Agile Practices Certification Study Guide",
+        "certName": "",
+        "price": 9.99,
+        "type": "study-guide"
+        
+      },
+      {
+        "id": "saam",
+        "name": "Agile Mentor Certification Assessment",
+        "certName": "Agile Mentor",
+        "price": 24.99,
+        "type": "assessment"
+       
+      },
+      {
+        "id": "saam-sg",
+        "name": "Agile Mentor Certification Study Guide",
+        "certName": "",
+        "price": 9.99,
+        "type": "study-guide"
+        
+      },
+      {
+        "id": "sapm",
+        "name": "Project Management Certification Assessment",
+        "certName": "Project Management",
+        "price": 24.99,
+        "type": "assessment"
+       
+      },
+      {
+        "id": "sapm-sg",
+        "name": "Project Management Certification Study Guide",
+        "certName": "",
+        "price": 9.99,
+        "type": "study-guide"
+        
+      }
+  ]
+  

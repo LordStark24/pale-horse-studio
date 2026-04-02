@@ -1,0 +1,23 @@
+{
+    "sasc": {
+      "title": "Welcome to the Scrum Coach Certification Assessment",
+      "description": "There is no time limit to answer the 60 questions. You must obtain a final mark of 80% in order to pass the assessment. ",
+        "details": "Note: the system will log you out if you are idle for 2hrs."
+    },
+    "sapm": {
+        "title": "Welcome to the Stark Agile Project Management Certification Assessment",
+        "description": "There is no time limit to answer the 60 questions. You must obtain a final mark of 80% in order to pass the assessment. ",
+        "details": "Note: the system will log you out if you are idle for 2hrs."
+    },
+    "saam": {
+        "title": "Welcome to the Agile Mentor Certification Assessment",
+        "description": "There is no time limit to answer the 60 questions. You must obtain a final mark of 80% in order to pass the assessment. ",
+        "details": "Note: the system will log you out if you are idle for 2hrs."
+    },
+    "saap": {
+        "title": "Welcome to the Agile Practices Certification Assessment",
+        "description": "There is no time limit to answer the 60 questions. You must obtain a final mark of 80% in order to pass the assessment. ",
+        "details": "Note: the system will log you out if you are idle for 2hrs."
+    }
+}
+  

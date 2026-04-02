@@ -1,0 +1,275 @@
+{
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the Agile Manifesto?",
+        "options": [
+          "A set of values and principles for software development",
+          "A specific methodology for project management",
+          "A document outlining project requirements",
+          "A tool for tracking progress in software development"
+        ],
+        "answer": "A set of values and principles for software development"
+      },
+      {
+        "id": 2,
+        "question": "What is Scrum?",
+        "options": [
+          "A framework for agile software development",
+          "A project management tool",
+          "A set of best practices for software development",
+          "A type of software testing"
+        ],
+        "answer": "A framework for agile software development"
+      },
+      {
+        "id": 3,
+        "question": "What is a sprint in Scrum?",
+        "options": [
+          "A meeting where team members discuss progress",
+          "A specific phase of the software development process",
+          "A tool for tracking project progress",
+          "A type of software testing"
+        ],
+        "answer": "A specific phase of the software development process"
+      },
+      {
+        "id": 4,
+        "question": "Who is responsible for creating the product backlog in Scrum?",
+        "options": [
+          "The product owner",
+          "The development team",
+          "The Scrum master",
+          "The stakeholders"
+        ],
+        "answer": "The product owner"
+      },
+      {
+        "id": 5,
+        "question": "What is the role of the Scrum master?",
+        "options": [
+          "To manage the development team",
+          "To create the product backlog",
+          "To facilitate the Scrum process",
+          "To communicate with stakeholders"
+        ],
+        "answer": "To facilitate the Scrum process"
+      },
+      {
+        "id": 6,
+        "question": "What is the purpose of the sprint retrospective?",
+        "options": [
+          "To plan the next sprint",
+          "To review the product backlog",
+          "To discuss what went well and what could be improved",
+          "To present the latest sprint results"
+        ],
+        "answer": "To discuss what went well and what could be improved"
+      },
+      {
+        "id": 7,
+        "question": "What is the recommended length of a sprint in Scrum?",
+        "options": ["1 week", "2 weeks", "3 weeks", "4 weeks"],
+        "answer": "2 weeks"
+      },
+      {
+        "id": 8,
+        "question": "What is a user story in Scrum?",
+        "options": [
+          "A brief description of a feature or functionality",
+          "A technical specification",
+          "A type of software testing",
+          "A document outlining project requirements"
+        ],
+        "answer": "A brief description of a feature or functionality"
+      },
+      {
+        "id": 9,
+        "question": "What is the purpose of a sprint review?",
+        "options": [
+          "To plan the next sprint",
+          "To review the product backlog",
+          "To demonstrate the work completed during the sprint",
+          "To discuss what went well and what could be improved"
+        ],
+        "answer": "To demonstrate the work completed during the sprint"
+      },
+      {
+        "id": 10,
+        "question": "What is the purpose of the daily Scrum meeting?",
+        "options": [
+          "To discuss project requirements",
+          "To review the product backlog",
+          "To allow the team to discuss their daily activities that align with the sprint goal",
+          "To plan the next sprint"
+        ],
+        "answer": "To allow the team to discuss their daily activities that align with the sprint goal"
+      },
+      {
+        "id": 11,
+        "question": "What is the definition of done in Scrum?",
+        "options": [
+          "A list of tasks completed during a sprint",
+          "A statement of acceptance criteria for a user story",
+          "A document outlining project requirements",
+          "A tool for tracking progress in software development"
+        ],
+        "answer": "A statement of acceptance criteria for a user story"
+      },
+      {
+        "id": 12,
+        "question": "What is the purpose of the sprint goal?",
+        "options": [
+          "To provide a high-level overview of the sprint",
+          "To track progress during the sprint",
+          "To communicate with stakeholders",
+          "To plan the next sprint"
+        ],
+        "answer": "To provide a high-level overview of the sprint"
+      },
+      {
+        "id": 13,
+        "question": "What is the difference between the product owner and the Scrum master?",
+        "options": [
+          "The product owner is responsible for the development team and the Scrum master is responsible for the product backlog",
+          "The product owner is responsible for the product backlog and the Scrum master is responsible for the development team",
+          "The product owner is responsible for facilitating the Scrum process and the Scrum master is responsible for communicating with stakeholders",
+          "The product owner and the Scrum master have the same responsibilities"
+        ],
+        "answer": "The product owner is responsible for the product backlog and the Scrum master is responsible for the development team"
+      },
+      {
+        "id": 14,
+        "question": "What is the purpose of the product vision in Scrum?",
+        "options": [
+          "To provide a high-level overview of the project",
+          "To track progress during the project",
+          "To communicate with stakeholders",
+          "To plan the next sprint"
+        ],
+        "answer": "To provide a high-level overview of the project"
+      },
+      {
+        "id": 15,
+        "question": "What is the purpose of the sprint backlog?",
+        "options": [
+          "To communicate with stakeholders",
+          "To provide a high-level overview of the sprint",
+          "To prioritize the user stories for the sprint",
+          "To track progress during the sprint"
+        ],
+        "answer": "To track progress during the sprint"
+      },
+      {
+        "id": 16,
+        "question": "What is the purpose of the burn-down chart in Scrum?",
+        "options": [
+          "To track progress during the sprint",
+          "To communicate with stakeholders",
+          "To provide a high-level overview of the sprint",
+          "To prioritize the user stories for the sprint"
+        ],
+        "answer": "To track progress during the sprint"
+      },
+      {
+        "id": 17,
+        "question": "What is the purpose of the sprint planning meeting?",
+        "options": [
+          "To discuss progress on the product backlog",
+          "To review the sprint backlog",
+          "To plan the work for the upcoming sprint",
+          "To demonstrate the work completed during the sprint"
+        ],
+        "answer": "To plan the work for the upcoming sprint"
+      },
+      {
+        "id": 18,
+        "question": "What is the purpose of the product backlog refinement meeting?",
+        "options": [
+          "To plan the work for the upcoming sprint",
+          "To review the work completed during the sprint",
+          "To prioritize the user stories in the product backlog",
+          "To discuss progress on the sprint backlog"
+        ],
+        "answer": "To prioritize the user stories in the product backlog"
+      },
+      {
+        "id": 19,
+        "question": "What is the recommended size for a Scrum team?",
+        "options": [
+          "3-5 members",
+          "5-7 members",
+          "7-9 members",
+          "10 or more members"
+        ],
+        "answer": "5-7 members"
+      },
+      {
+        "id": 20,
+        "question": "What is the purpose of the daily Scrum meeting?",
+        "options": [
+          "To plan the work for the upcoming sprint",
+          "To review the work completed during the sprint",
+          "To discuss progress on the product backlog",
+          "To synchronize the development team's work"
+        ],
+        "answer": "To synchronize the development team's work"
+      },
+      {
+        "id": 21,
+        "question": "What is the role of the development team in Scrum?",
+        "options": [
+          "To plan the work for the upcoming sprint",
+          "To develop and deliver a potentially shippable increment of product functionality",
+          "To prioritize the user stories in the product backlog",
+          "To communicate with stakeholders"
+        ],
+        "answer": "To develop and deliver a potentially shippable increment of product functionality"
+      },
+      {
+        "id": 22,
+        "question": "What is the difference between a sprint review and a sprint retrospective?",
+        "options": [
+          "A sprint review focuses on the product increment and a sprint retrospective focuses on the process",
+          "A sprint review focuses on the process and a sprint retrospective focuses on the product increment",
+          "A sprint review is led by the Scrum master and a sprint retrospective is led by the product owner",
+          "A sprint review and a sprint retrospective have the same focus"
+        ],
+        "answer": "A sprint review focuses on the product increment and a sprint retrospective focuses on the process"
+      },
+      {
+        "id": 23,
+        "question": "What is the role of the Scrum master in Scrum?",
+        "options": [
+          "To develop and deliver a potentially shippable increment of product functionality",
+          "To facilitate the Scrum process and ensure the development team follows the Scrum framework",
+          "To prioritize the user stories in the product backlog",
+          "To communicate with stakeholders"
+        ],
+        "answer": "To facilitate the Scrum process and ensure the development team follows the Scrum framework"
+      },
+      {
+        "id": 24,
+        "question": "What is the purpose of the sprint retrospective meeting?",
+        "options": [
+          "To plan the work for the upcoming sprint",
+          "To review the work completed during the sprint",
+          "To discuss progress on the product backlog",
+          "To reflect on the previous sprint and identify ways to improve the process"
+        ],
+        "answer": "To reflect on the previous sprint and identify ways to improve the process"
+      },
+      {
+        "id": 25,
+        "question": "What is the difference between a user story and a task?",
+        "options": [
+          "A user story describes what needs to be done and a task describes how it will be done",
+          "A user story is completed during a sprint and a task is completed during a product increment",
+          "A user story is the responsibility of the product owner and a task is the responsibility of the Scrum master",
+          "A user story and a task have the same meaning"
+        ],
+        "answer": "A user story describes what needs to be done and a task describes how it will be done"
+      }
+    ]
+  }
+  

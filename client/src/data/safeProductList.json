@@ -1,0 +1,63 @@
+[
+    {
+      "id": "SSM",
+      "name": "SAFe® Scrum Master",
+      "image": "ssm",
+      "description": "For Scrum Masters learning about their role in a SAFe enterprise context. Learn to facilitate Team and ART Level events for successful agile execution, explore Scrum in the context of the entire enterprise, and become a servant leader and coach. SAFe Scrum Masters help Agile Teams to deliver the maximum business value that is achievable through SAFe."
+    },
+    {
+      "id": "POPM",
+      "name": "SAFe® Product Owner/Product Manager",
+      "image": "popm",
+      "description": "For Product Management professionals to apply Lean-Agile values and principles and economic prioritization, and develop skills in writing epics, Capabilities, Features, and user stories within the context of SAFe. SAFe PO/PMs enable product development flow, drive ART execution, and operate in the enterprise to drive the continuous delivery of value."
+    },
+    {
+        "id": "cert2",
+        "name": "Certification Two",
+        "image": "/images/cert2.png",
+        "description": "Description for Certification Two..."
+      },
+      {
+        "id": "cert2",
+        "name": "Certification Two",
+        "image": "/images/cert2.png",
+        "description": "Description for Certification Two..."
+      },
+      {
+        "id": "cert2",
+        "name": "Certification Two",
+        "image": "/images/cert2.png",
+        "description": "Description for Certification Two..."
+      },
+      {
+        "id": "cert2",
+        "name": "Certification Two",
+        "image": "/images/cert2.png",
+        "description": "Description for Certification Two..."
+      },
+      {
+        "id": "cert2",
+        "name": "Certification Two",
+        "image": "/images/cert2.png",
+        "description": "Description for Certification Two..."
+      },
+      {
+        "id": "cert2",
+        "name": "Certification Two",
+        "image": "/images/cert2.png",
+        "description": "Description for Certification Two..."
+      },
+      {
+        "id": "cert2",
+        "name": "Certification Two",
+        "image": "/images/cert2.png",
+        "description": "Description for Certification Two..."
+      },
+      {
+        "id": "cert2",
+        "name": "Certification Two",
+        "image": "/images/cert2.png",
+        "description": "Description for Certification Two..."
+      }
+  ]
+  
