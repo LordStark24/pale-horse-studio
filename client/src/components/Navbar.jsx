@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef, useContext } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import MenuIcon from "@mui/icons-material/Menu";
 import MenuOpenIcon from "@mui/icons-material/MenuOpen";
-import NavLogo from "../assets/logo/logolong.png";
+import NavLogo from "../assets/logo/PHSlonglogo.png";
 import defaultPic from "../assets/user.png";
 import { TiShoppingCart } from "react-icons/ti";
 import { CartContext } from "./store/CartContext";

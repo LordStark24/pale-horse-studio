@@ -4,7 +4,7 @@ const apiBaseUrl = import.meta.env.VITE_API_BASE_URL;
 import { Link, useNavigate } from "react-router-dom";
 import { AuthContext } from "../../components/shared/auth-context";
 import RowForm from "../registration/RowForm";
-import logo from "../../assets/logo/LogoHat.png";
+import logo from "../../assets/logo/Horse.png";
 import Spinner from "../../components/shared/Spinner";
 
 const Login = ({ isLoginModalOpen, closeLoginModal, switchToRegister }) => {

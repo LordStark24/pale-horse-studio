@@ -1,7 +1,7 @@
 import safill01 from "../../assets/hex/sasolid01.png";
 import sagrad01 from "../../assets/hex/sagrad01.png";
 import sagrad02 from "../../assets/hex/sagrad02.png";
-import heroIMG from "../../assets/backgrounds/heroIMG.jpeg";
+import heroIMG from "../../assets/backgrounds/heroIMG.jpg";
 
 const HeroBackground = () => {
   return (

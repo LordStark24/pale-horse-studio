@@ -4,7 +4,7 @@ const apiBaseUrl = import.meta.env.VITE_API_BASE_URL;
 import { useNavigate } from "react-router-dom";
 import RowForm from "../registration/RowForm";
 import PasswordRules from "../utils/PasswordRules";
-import logo from "../../assets/logo/LogoHat.png";
+import logo from "../../assets/logo/Horse.png";
 
 // Helper to post form data to backend using Axios
 const postFormData = async (userData) => {

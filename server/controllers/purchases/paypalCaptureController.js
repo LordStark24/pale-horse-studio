@@ -75,8 +75,8 @@ async function createReceiptPDF(
       .fontSize(20)
       .text("INVOICE", 200, 65, { align: "right" })
       .fontSize(10)
-      .text("https://blackhatcasting.com", 50, 90, { align: "left" })
-      .text("inquire@blackhatcasting.com", 50, 105, { align: "left" });
+      .text("https://palehorsestudio.com", 50, 90, { align: "left" })
+      .text("info@palehorsestudio.com", 50, 105, { align: "left" });
 
     const formattedDate = new Date().toLocaleDateString("en-US", {
       year: "numeric",
@@ -333,7 +333,7 @@ const paypalCaptureOrder = async (req, res) => {
       const info = await transporter.sendMail({
         from: process.env.EMAIL_USER,
         to: user.email,
-        subject: "Your Purchase Receipt from Black Hat Casting.",
+        subject: "Your Purchase Receipt from Pale Horse Studio.",
         text:
           "Thank you for your business. Please find your paid invoice attached.",
         attachments: [{ filename: fileName, path: filePath }],
@@ -428,8 +428,8 @@ module.exports = { paypalCaptureOrder };
 //     .fontSize(20)
 //     .text("INVOICE", 200, 65, { align: "right" })
 //     .fontSize(10)
-//     .text("https://blackhatcasting.com", 50, 90, { align: "left" })
-//     .text("inquire@blackhatcasting.com", 50, 105, { align: "left" });
+//     .text("https://palehorsestudio.com", 50, 90, { align: "left" })
+//     .text("info@palehorsestudio.com", 50, 105, { align: "left" });
 
 //   const formattedDate = new Date().toLocaleDateString("en-US", {
 //     year: "numeric",
@@ -620,7 +620,7 @@ module.exports = { paypalCaptureOrder };
 //     await transporter.sendMail({
 //       from: process.env.EMAIL_USER,
 //       to: user.email,
-//       subject: "Your Purchase Receipt from Black Hat Casting.",
+//       subject: "Your Purchase Receipt from Pale Horse Studio.",
 //       text:
 //         "Thank you for your business. Please find your paid invoice attached.",
 //       attachments: [{ filename: fileName, path: filePath }],
